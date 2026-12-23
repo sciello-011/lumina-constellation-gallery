@@ -1,0 +1,9 @@
+<svg width="500" height="500" viewBox="0 0 500 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+<line x1="74.3534" y1="51.8622" x2="286.658" y2="111.237" stroke="white"/>
+<line x1="287.019" y1="111.654" x2="314.754" y2="325.131" stroke="white"/>
+<line x1="314.68" y1="324.927" x2="400.422" y2="459.693" stroke="white"/>
+<circle cx="314.258" cy="325.195" r="7.755" fill="white"/>
+<circle cx="286.524" cy="111.719" r="7.755" fill="white"/>
+<circle cx="74.2189" cy="52.3437" r="7.755" fill="white"/>
+<circle cx="400" cy="459.961" r="7.755" fill="white"/>
+</svg>

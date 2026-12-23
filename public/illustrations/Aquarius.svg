@@ -1,0 +1,30 @@
+<svg width="500" height="500" viewBox="0 0 500 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+<circle cx="31.755" cy="384.755" r="7.755" fill="white"/>
+<circle cx="83.755" cy="324.755" r="7.755" fill="white"/>
+<circle cx="104.755" cy="298.755" r="7.755" fill="white"/>
+<circle cx="112.755" cy="225.755" r="7.755" fill="white"/>
+<circle cx="49.755" cy="193.755" r="7.755" fill="white"/>
+<circle cx="183.755" cy="144.755" r="7.755" fill="white"/>
+<circle cx="204.755" cy="148.755" r="7.755" fill="white"/>
+<circle cx="223.755" cy="170.755" r="7.755" fill="white"/>
+<circle cx="272.755" cy="169.755" r="7.755" fill="white"/>
+<circle cx="220.755" cy="251.755" r="7.755" fill="white"/>
+<circle cx="226.755" cy="298.755" r="7.755" fill="white"/>
+<circle cx="230.755" cy="327.755" r="7.755" fill="white"/>
+<circle cx="360.755" cy="257.755" r="7.755" fill="white"/>
+<circle cx="360.755" cy="257.755" r="7.755" fill="white"/>
+<circle cx="478.755" cy="344.755" r="7.755" fill="white"/>
+<line x1="30.6253" y1="384.669" x2="83.6253" y2="324.669" stroke="white"/>
+<line x1="105.375" y1="299.33" x2="83.3754" y2="324.33" stroke="white"/>
+<line x1="113.497" y1="226.054" x2="105.497" y2="299.054" stroke="white"/>
+<line x1="49.2236" y1="193.553" x2="113.224" y2="225.553" stroke="white"/>
+<line x1="49.8283" y1="193.53" x2="183.828" y2="144.53" stroke="white"/>
+<line x1="184.094" y1="144.509" x2="205.094" y2="148.509" stroke="white"/>
+<line x1="205.38" y1="150.675" x2="223.38" y2="171.675" stroke="white"/>
+<line x1="223.98" y1="171.5" x2="272.98" y2="169.5" stroke="white"/>
+<line x1="272.426" y1="169.262" x2="221.426" y2="252.262" stroke="white"/>
+<line x1="221.496" y1="251.937" x2="227.496" y2="298.937" stroke="white"/>
+<line x1="227.495" y1="298.932" x2="231.495" y2="327.932" stroke="white"/>
+<line x1="272.354" y1="168.646" x2="361.354" y2="257.646" stroke="white"/>
+<line x1="361.301" y1="255.601" x2="479.301" y2="344.601" stroke="white"/>
+</svg>

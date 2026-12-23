@@ -1,0 +1,1683 @@
+[
+ {
+  "id": "and",
+  "name": "Andromeda",
+  "english_name": "Princess of Ethiopia",
+  "hemisphere": "Northern",
+  "season": "Autumn",
+  "main_stars": [
+   "Mirach",
+   "Alpheratz",
+   "Almach"
+  ],
+  "description": "Andromeda is known in English as The Chained Princess. The brightest star in its figure here is Mirach, at apparent magnitude 2.07.",
+  "history": "One of the 48 constellations listed by Ptolemy in the 2nd century CE.",
+  "mythology": "Andromeda was chained to a rock as a sacrifice and rescued by Perseus.",
+  "facts": [],
+  "illustration": "/illustrations/Andromeda.svg",
+  "featured": false
+ },
+ {
+  "id": "ant",
+  "name": "Antlia",
+  "abbreviation": "Ant",
+  "english_name": "The Air Pump",
+  "hemisphere": "Southern",
+  "season": "Spring",
+  "main_stars": [
+   "α Ant",
+   "ε Ant",
+   "ι Ant"
+  ],
+  "description": "Antlia is known in English as The Air Pump. The brightest star in its figure here is α Ant, at apparent magnitude 4.28.",
+  "history": "Introduced by Nicolas-Louis de Lacaille in the 18th century after observing the southern sky.",
+  "mythology": "",
+  "facts": [],
+  "illustration": "/illustrations/Antlia.svg",
+  "featured": false
+ },
+ {
+  "id": "aps",
+  "name": "Apus",
+  "abbreviation": "Aps",
+  "english_name": "The Bird of Paradise",
+  "hemisphere": "Southern",
+  "season": "Summer",
+  "main_stars": [
+   "α Aps",
+   "γ Aps",
+   "β Aps"
+  ],
+  "description": "Apus is known in English as The Bird of Paradise. The brightest star in its figure here is α Aps, at apparent magnitude 3.83.",
+  "history": "Introduced in the late 1590s from southern observations by Keyser and de Houtman.",
+  "mythology": "",
+  "facts": [],
+  "illustration": "/illustrations/Apus.svg",
+  "featured": false
+ },
+ {
+  "id": "aqr",
+  "name": "Aquarius",
+  "abbreviation": "Aqr",
+  "english_name": "The Water Bearer",
+  "hemisphere": "Both",
+  "season": "Autumn",
+  "main_stars": [
+   "Sadalsuud",
+   "Sadalmelik",
+   "Sadaltager"
+  ],
+  "description": "Aquarius is known in English as The Water Bearer. The brightest star in its figure here is Sadalsuud, at apparent magnitude 2.9.",
+  "history": "One of the 48 constellations listed by Ptolemy in the 2nd century CE.",
+  "mythology": "Often identified with Ganymede, cupbearer to the gods.",
+  "facts": [],
+  "illustration": "/illustrations/Aquarius.svg",
+  "featured": false
+ },
+ {
+  "id": "aql",
+  "name": "Aquila",
+  "abbreviation": "Aql",
+  "english_name": "The Eagle",
+  "hemisphere": "Both",
+  "season": "Summer",
+  "main_stars": [
+   "Altair",
+   "Tarazed",
+   "Okab"
+  ],
+  "description": "Aquila is known in English as The Eagle. The brightest star in its figure here is Altair, at apparent magnitude 0.76.",
+  "history": "One of the 48 constellations listed by Ptolemy in the 2nd century CE.",
+  "mythology": "The eagle of Zeus, which carried his thunderbolts.",
+  "facts": [],
+  "illustration": "/illustrations/Aquila.svg",
+  "featured": false
+ },
+ {
+  "id": "ara",
+  "name": "Ara",
+  "abbreviation": "Ara",
+  "english_name": "The Altar",
+  "hemisphere": "Southern",
+  "season": "Summer",
+  "main_stars": [
+   "Choo",
+   "β Ara",
+   "ζ Ara"
+  ],
+  "description": "Ara is known in English as The Altar. The brightest star in its figure here is Choo, at apparent magnitude 2.84.",
+  "history": "One of the 48 constellations listed by Ptolemy in the 2nd century CE.",
+  "mythology": "",
+  "facts": [],
+  "illustration": "/illustrations/Ara.svg",
+  "featured": false
+ },
+ {
+  "id": "ari",
+  "name": "Aries",
+  "abbreviation": "Ari",
+  "english_name": "The Ram",
+  "hemisphere": "Northern",
+  "season": "Autumn",
+  "main_stars": [
+   "Hamal",
+   "Sheratan",
+   "Bharani"
+  ],
+  "description": "Aries is known in English as The Ram. The brightest star in its figure here is Hamal, at apparent magnitude 2.01.",
+  "history": "One of the 48 constellations listed by Ptolemy in the 2nd century CE.",
+  "mythology": "The ram with the Golden Fleece.",
+  "facts": [],
+  "illustration": "/illustrations/Aries.svg",
+  "featured": false
+ },
+ {
+  "id": "aur",
+  "name": "Auriga",
+  "abbreviation": "Aur",
+  "english_name": "The Charioteer",
+  "hemisphere": "Northern",
+  "season": "Winter",
+  "main_stars": [
+   "Capella",
+   "Menkalinan",
+   "Mahasim"
+  ],
+  "description": "Auriga is known in English as The Charioteer. The brightest star in its figure here is Capella, at apparent magnitude 0.08.",
+  "history": "One of the 48 constellations listed by Ptolemy in the 2nd century CE.",
+  "mythology": "",
+  "facts": [],
+  "illustration": "/illustrations/Auriga.svg",
+  "featured": false
+ },
+ {
+  "id": "boo",
+  "name": "Bootes",
+  "abbreviation": "Boo",
+  "english_name": "The Herdsman",
+  "hemisphere": "Northern",
+  "season": "Spring",
+  "main_stars": [
+   "Arcturus",
+   "Izar",
+   "Muphrid"
+  ],
+  "description": "Boötes is known in English as The Herdsman. The brightest star in its figure here is Arcturus, at apparent magnitude -0.05.",
+  "history": "One of the 48 constellations listed by Ptolemy in the 2nd century CE.",
+  "mythology": "Often seen as a herdsman driving the bear around the pole.",
+  "facts": [],
+  "illustration": "/illustrations/Bootes.svg",
+  "featured": false
+ },
+ {
+  "id": "cae",
+  "name": "Caelum",
+  "abbreviation": "Cae",
+  "english_name": "The Graving tool",
+  "hemisphere": "Southern",
+  "season": "Winter",
+  "main_stars": [
+   "α Cae",
+   "γ Cae",
+   "β Cae"
+  ],
+  "description": "Caelum is known in English as The Chisel. The brightest star in its figure here is α Cae, at apparent magnitude 4.44.",
+  "history": "Introduced by Nicolas-Louis de Lacaille in the 18th century after observing the southern sky.",
+  "mythology": "",
+  "facts": [],
+  "illustration": "/illustrations/Caelum.svg",
+  "featured": false
+ },
+ {
+  "id": "cam",
+  "name": "Camelopardalis",
+  "abbreviation": "Cam",
+  "english_name": "The Giraffe",
+  "hemisphere": "Northern",
+  "season": "Winter",
+  "main_stars": [
+   "β Cam",
+   "CS Cam",
+   "α Cam"
+  ],
+  "description": "Camelopardalis is known in English as The Giraffe. The brightest star in its figure here is β Cam, at apparent magnitude 4.03.",
+  "history": "Introduced by Petrus Plancius around the turn of the 17th century.",
+  "mythology": "",
+  "facts": [],
+  "illustration": "/illustrations/Camelopardalis.svg",
+  "featured": false
+ },
+ {
+  "id": "cnc",
+  "name": "Cancer",
+  "abbreviation": "Cnc",
+  "english_name": "The Crab",
+  "hemisphere": "Northern",
+  "season": "Winter",
+  "main_stars": [
+   "Tarf",
+   "Asellus Australis",
+   "Zubanah"
+  ],
+  "description": "Cancer is known in English as The Crab. The brightest star in its figure here is Tarf, at apparent magnitude 3.53.",
+  "history": "One of the 48 constellations listed by Ptolemy in the 2nd century CE.",
+  "mythology": "The crab sent by Hera to distract Heracles as he fought the Hydra.",
+  "facts": [],
+  "illustration": "/illustrations/Cancer.svg",
+  "featured": false
+ },
+ {
+  "id": "cvn",
+  "name": "Canes Venatici",
+  "abbreviation": "CVn",
+  "english_name": "The Hunting Dogs",
+  "hemisphere": "Northern",
+  "season": "Spring",
+  "main_stars": [
+   "Chara",
+   "α1 CVn"
+  ],
+  "description": "Canes Venatici is known in English as The Hunting Dogs. The brightest star in its figure here is Chara, at apparent magnitude 4.24.",
+  "history": "Introduced by Johannes Hevelius in the late 17th century.",
+  "mythology": "",
+  "facts": [],
+  "illustration": "/illustrations/Canes-venatici.svg",
+  "featured": false
+ },
+ {
+  "id": "cma",
+  "name": "Canis Major",
+  "abbreviation": "CMa",
+  "english_name": "The Big Dog",
+  "hemisphere": "Southern",
+  "season": "Winter",
+  "main_stars": [
+   "Sirius",
+   "Adhara",
+   "Wezen"
+  ],
+  "description": "Canis Major is known in English as The Great Dog. The brightest star in its figure here is Sirius, at apparent magnitude -1.44.",
+  "history": "One of the 48 constellations listed by Ptolemy in the 2nd century CE.",
+  "mythology": "Often described as one of Orion's hunting dogs.",
+  "facts": [],
+  "illustration": "/illustrations/Canis-major.svg",
+  "featured": false
+ },
+ {
+  "id": "cmi",
+  "name": "Canis Minor",
+  "abbreviation": "CMi",
+  "english_name": "The Little Dog",
+  "hemisphere": "Both",
+  "season": "Winter",
+  "main_stars": [
+   "Procyon",
+   "Gomeisa"
+  ],
+  "description": "Canis Minor is known in English as The Little Dog. The brightest star in its figure here is Procyon, at apparent magnitude 0.4.",
+  "history": "One of the 48 constellations listed by Ptolemy in the 2nd century CE.",
+  "mythology": "",
+  "facts": [],
+  "illustration": "/illustrations/Canis-minor.svg",
+  "featured": false
+ },
+ {
+  "id": "cap",
+  "name": "Capricornus",
+  "abbreviation": "Cap",
+  "english_name": "The Sea Goat",
+  "hemisphere": "Southern",
+  "season": "Autumn",
+  "main_stars": [
+   "Deneb Algedi",
+   "Dabih",
+   "Nashira"
+  ],
+  "description": "Capricornus is known in English as The Sea Goat. The brightest star in its figure here is Deneb Algedi, at apparent magnitude 2.85.",
+  "history": "One of the 48 constellations listed by Ptolemy in the 2nd century CE.",
+  "mythology": "",
+  "facts": [],
+  "illustration": "/illustrations/Capricornus.svg",
+  "featured": false
+ },
+ {
+  "id": "car",
+  "name": "Carina",
+  "abbreviation": "Car",
+  "english_name": "The Keel of Argonauts' ship",
+  "hemisphere": "Southern",
+  "season": "Spring",
+  "main_stars": [
+   "Canopus",
+   "Miaplacidus",
+   "Avior"
+  ],
+  "description": "Carina is known in English as The Keel. The brightest star in its figure here is Canopus, at apparent magnitude -0.62.",
+  "history": "Once part of Ptolemy's large ship constellation, Argo Navis, which was later divided.",
+  "mythology": "",
+  "facts": [],
+  "illustration": "/illustrations/Carina.svg",
+  "featured": false
+ },
+ {
+  "id": "cas",
+  "name": "Cassiopeia",
+  "abbreviation": "Cas",
+  "english_name": "The Queen of Ethiopia",
+  "hemisphere": "Northern",
+  "season": "Autumn",
+  "main_stars": [
+   "Schedar",
+   "Caph",
+   "Gamma Cassiopeiae"
+  ],
+  "description": "A northern constellation known for its W shape.",
+  "history": "From Ptolemy's list of 48 constellations (2nd century CE).",
+  "mythology": "Cassiopeia was a queen punished for her boasting.",
+  "facts": [
+   "Its W sits across the Pole Star from the Big Dipper."
+  ],
+  "illustration": "/illustrations/Cassiopeia.svg",
+  "featured": true
+ },
+ {
+  "id": "cen",
+  "name": "Centaurus",
+  "abbreviation": "Cen",
+  "english_name": "The Centaur",
+  "hemisphere": "Southern",
+  "season": "Spring",
+  "main_stars": [
+   "Hadar",
+   "Toliman",
+   "Menkent"
+  ],
+  "description": "Centaurus is known in English as The Centaur. The brightest star in its figure here is Hadar, at apparent magnitude 0.61.",
+  "history": "One of the 48 constellations listed by Ptolemy in the 2nd century CE.",
+  "mythology": "A centaur, half human and half horse.",
+  "facts": [],
+  "illustration": "/illustrations/Centaurus.svg",
+  "featured": false
+ },
+ {
+  "id": "cep",
+  "name": "Cepheus",
+  "abbreviation": "Cep",
+  "english_name": "The King of Ethiopia",
+  "hemisphere": "Northern",
+  "season": "Autumn",
+  "main_stars": [
+   "Alderamin",
+   "Errai",
+   "Alfirk"
+  ],
+  "description": "Cepheus is known in English as The King. The brightest star in its figure here is Alderamin, at apparent magnitude 2.45.",
+  "history": "One of the 48 constellations listed by Ptolemy in the 2nd century CE.",
+  "mythology": "Cepheus was the king married to Cassiopeia and father of Andromeda.",
+  "facts": [],
+  "illustration": "/illustrations/Cepheus.svg",
+  "featured": false
+ },
+ {
+  "id": "cet",
+  "name": "Cetus",
+  "abbreviation": "Cet",
+  "english_name": "The Sea Monster",
+  "hemisphere": "Both",
+  "season": "Autumn",
+  "main_stars": [
+   "Diphda",
+   "Menkar",
+   "Dheneb"
+  ],
+  "description": "Cetus is known in English as The Sea Monster. The brightest star in its figure here is Diphda, at apparent magnitude 2.04.",
+  "history": "One of the 48 constellations listed by Ptolemy in the 2nd century CE.",
+  "mythology": "The sea monster sent to devour Andromeda.",
+  "facts": [],
+  "illustration": "/illustrations/Cetus.svg",
+  "featured": false
+ },
+ {
+  "id": "cha",
+  "name": "Chamaeleon",
+  "abbreviation": "Cha",
+  "english_name": "The Chameleon",
+  "hemisphere": "Southern",
+  "season": "Spring",
+  "main_stars": [
+   "α Cha",
+   "γ Cha",
+   "β Cha"
+  ],
+  "description": "Chamaeleon is known in English as The Chameleon. The brightest star in its figure here is α Cha, at apparent magnitude 4.05.",
+  "history": "Introduced in the late 1590s from southern observations by Keyser and de Houtman.",
+  "mythology": "",
+  "facts": [],
+  "illustration": "/illustrations/Chamaeleon.svg",
+  "featured": false
+ },
+ {
+  "id": "cir",
+  "name": "Circinus",
+  "abbreviation": "Cir",
+  "english_name": "The Compasses",
+  "hemisphere": "Southern",
+  "season": "Summer",
+  "main_stars": [
+   "α Cir",
+   "β Cir",
+   "γ Cir"
+  ],
+  "description": "Circinus is known in English as The Compasses. The brightest star in its figure here is α Cir, at apparent magnitude 3.18.",
+  "history": "Introduced by Nicolas-Louis de Lacaille in the 18th century after observing the southern sky.",
+  "mythology": "",
+  "facts": [],
+  "illustration": "/illustrations/Circinus.svg",
+  "featured": false
+ },
+ {
+  "id": "col",
+  "name": "Columba",
+  "abbreviation": "Col",
+  "english_name": "The Dove",
+  "hemisphere": "Southern",
+  "season": "Winter",
+  "main_stars": [
+   "Phact",
+   "Wazn",
+   "δ Col"
+  ],
+  "description": "Columba is known in English as The Dove. The brightest star in its figure here is Phact, at apparent magnitude 2.65.",
+  "history": "Introduced by Petrus Plancius around the turn of the 17th century.",
+  "mythology": "",
+  "facts": [],
+  "illustration": "/illustrations/Columba.svg",
+  "featured": false
+ },
+ {
+  "id": "com",
+  "name": "Coma Berenices",
+  "abbreviation": "Com",
+  "english_name": "The Berenice's Hair",
+  "hemisphere": "Northern",
+  "season": "Spring",
+  "main_stars": [
+   "β Com",
+   "Diadem",
+   "Al Dafirah"
+  ],
+  "description": "Coma Berenices is known in English as The Berenice's Hair. The brightest star in its figure here is β Com, at apparent magnitude 4.23.",
+  "history": "Its stars were known in antiquity; it became a separate constellation in the 16th century.",
+  "mythology": "",
+  "facts": [],
+  "illustration": "/illustrations/Coma-berenices.svg",
+  "featured": false
+ },
+ {
+  "id": "cra",
+  "name": "Corona Australis",
+  "abbreviation": "CrA",
+  "english_name": "The Southern Crown",
+  "hemisphere": "Southern",
+  "season": "Summer",
+  "main_stars": [
+   "β CrA",
+   "Meridiana",
+   "γ CrA"
+  ],
+  "description": "Corona Australis is known in English as The Southern Crown. The brightest star in its figure here is β CrA, at apparent magnitude 4.1.",
+  "history": "One of the 48 constellations listed by Ptolemy in the 2nd century CE.",
+  "mythology": "",
+  "facts": [],
+  "illustration": "/illustrations/Corona-australis.svg",
+  "featured": false
+ },
+ {
+  "id": "crb",
+  "name": "Corona Borealis",
+  "abbreviation": "CrB",
+  "english_name": "The Northern Crown",
+  "hemisphere": "Northern",
+  "season": "Summer",
+  "main_stars": [
+   "Alphecca",
+   "Nusakan",
+   "γ CrB"
+  ],
+  "description": "Corona Borealis is known in English as The Northern Crown. The brightest star in its figure here is Alphecca, at apparent magnitude 2.22.",
+  "history": "One of the 48 constellations listed by Ptolemy in the 2nd century CE.",
+  "mythology": "The crown of Ariadne.",
+  "facts": [],
+  "illustration": "/illustrations/Corona-borealis.svg",
+  "featured": false
+ },
+ {
+  "id": "crv",
+  "name": "Corvus",
+  "abbreviation": "Crv",
+  "english_name": "The Crow",
+  "hemisphere": "Southern",
+  "season": "Spring",
+  "main_stars": [
+   "Gienah",
+   "Kraz",
+   "Algorab"
+  ],
+  "description": "Corvus is known in English as The Crow. The brightest star in its figure here is Gienah, at apparent magnitude 2.58.",
+  "history": "One of the 48 constellations listed by Ptolemy in the 2nd century CE.",
+  "mythology": "The crow sent by Apollo to fetch water, which returned late with excuses.",
+  "facts": [],
+  "illustration": "/illustrations/Corvus.svg",
+  "featured": false
+ },
+ {
+  "id": "crt",
+  "name": "Crater",
+  "abbreviation": "Crt",
+  "english_name": "The Cup",
+  "hemisphere": "Southern",
+  "season": "Spring",
+  "main_stars": [
+   "Labr",
+   "γ Crt",
+   "Alkes"
+  ],
+  "description": "Crater is known in English as The Cup. The brightest star in its figure here is Labr, at apparent magnitude 3.56.",
+  "history": "One of the 48 constellations listed by Ptolemy in the 2nd century CE.",
+  "mythology": "",
+  "facts": [],
+  "illustration": "/illustrations/Crater.svg",
+  "featured": false
+ },
+ {
+  "id": "cru",
+  "name": "Crux",
+  "abbreviation": "Cru",
+  "english_name": "The Southern Cross",
+  "hemisphere": "Southern",
+  "season": "Spring",
+  "main_stars": [
+   "Acrux",
+   "Mimosa",
+   "Gacrux"
+  ],
+  "description": "The smallest of the 88 constellations.",
+  "history": "Its stars were once counted in Centaurus and were later charted separately in the age of European navigation.",
+  "mythology": "",
+  "facts": [
+   "It appears on the flags of Australia and New Zealand."
+  ],
+  "illustration": "/illustrations/Crux.svg",
+  "featured": true
+ },
+ {
+  "id": "cyg",
+  "name": "Cygnus",
+  "abbreviation": "Cyg",
+  "english_name": "The Swan",
+  "hemisphere": "Northern",
+  "season": "Summer",
+  "main_stars": [
+   "Deneb",
+   "Albireo",
+   "Sadr"
+  ],
+  "description": "A swan flying along the Milky Way.",
+  "history": "From Ptolemy's list of 48 constellations (2nd century CE).",
+  "mythology": "Linked with several Greek tales, including Zeus disguised as a swan.",
+  "facts": [
+   "Its brightest stars form the Northern Cross."
+  ],
+  "illustration": "/illustrations/Cygnus.svg",
+  "featured": true
+ },
+ {
+  "id": "del",
+  "name": "Delphinus",
+  "abbreviation": "Del",
+  "english_name": "The Porpoise",
+  "hemisphere": "Northern",
+  "season": "Summer",
+  "main_stars": [
+   "Rotanev",
+   "Sualocin",
+   "Aldulfin"
+  ],
+  "description": "Delphinus is known in English as The Dolphin. The brightest star in its figure here is Rotanev, at apparent magnitude 3.64.",
+  "history": "One of the 48 constellations listed by Ptolemy in the 2nd century CE.",
+  "mythology": "The dolphin that helped Poseidon win Amphitrite.",
+  "facts": [],
+  "illustration": "/illustrations/Delphinus.svg",
+  "featured": false
+ },
+ {
+  "id": "dor",
+  "name": "Dorado",
+  "abbreviation": "Dor",
+  "english_name": "The Swordfish",
+  "hemisphere": "Southern",
+  "season": "Winter",
+  "main_stars": [
+   "α Dor",
+   "β Dor",
+   "γ Dor"
+  ],
+  "description": "Dorado is known in English as The Dolphinfish. The brightest star in its figure here is α Dor, at apparent magnitude 3.3.",
+  "history": "Introduced in the late 1590s from southern observations by Keyser and de Houtman.",
+  "mythology": "",
+  "facts": [],
+  "illustration": "/illustrations/Dorado.svg",
+  "featured": false
+ },
+ {
+  "id": "dra",
+  "name": "Draco",
+  "abbreviation": "Dra",
+  "english_name": "The Dragon",
+  "hemisphere": "Northern",
+  "season": "Summer",
+  "main_stars": [
+   "Eltanin",
+   "Athebyne",
+   "Rastaban"
+  ],
+  "description": "Draco is known in English as The Dragon. The brightest star in its figure here is Eltanin, at apparent magnitude 2.24.",
+  "history": "One of the 48 constellations listed by Ptolemy in the 2nd century CE.",
+  "mythology": "Often identified with the dragon guarding the golden apples of the Hesperides.",
+  "facts": [],
+  "illustration": "/illustrations/Draco.svg",
+  "featured": false
+ },
+ {
+  "id": "equ",
+  "name": "Equuleus",
+  "abbreviation": "Equ",
+  "english_name": "The Little Horse",
+  "hemisphere": "Both",
+  "season": "Autumn",
+  "main_stars": [
+   "Kitalpha",
+   "δ Equ",
+   "γ Equ"
+  ],
+  "description": "Equuleus is known in English as The Little Horse. The brightest star in its figure here is Kitalpha, at apparent magnitude 3.92.",
+  "history": "One of the 48 constellations listed by Ptolemy in the 2nd century CE.",
+  "mythology": "",
+  "facts": [],
+  "illustration": "/illustrations/Equuleus.svg",
+  "featured": false
+ },
+ {
+  "id": "eri",
+  "name": "Eridanus",
+  "abbreviation": "Eri",
+  "english_name": "The River",
+  "hemisphere": "Southern",
+  "season": "Winter",
+  "main_stars": [
+   "Achernar",
+   "Cursa",
+   "Acamar"
+  ],
+  "description": "Eridanus is known in English as The River. The brightest star in its figure here is Achernar, at apparent magnitude 0.45.",
+  "history": "One of the 48 constellations listed by Ptolemy in the 2nd century CE.",
+  "mythology": "",
+  "facts": [],
+  "illustration": "/illustrations/Eridanus.svg",
+  "featured": false
+ },
+ {
+  "id": "for",
+  "name": "Fornax",
+  "abbreviation": "For",
+  "english_name": "The Furnace",
+  "hemisphere": "Southern",
+  "season": "Autumn",
+  "main_stars": [
+   "Dalim",
+   "β For",
+   "ν For"
+  ],
+  "description": "Fornax is known in English as The Furnace. The brightest star in its figure here is Dalim, at apparent magnitude 3.8.",
+  "history": "Introduced by Nicolas-Louis de Lacaille in the 18th century after observing the southern sky.",
+  "mythology": "",
+  "facts": [],
+  "illustration": "/illustrations/Fornax.svg",
+  "featured": false
+ },
+ {
+  "id": "gem",
+  "name": "Gemini",
+  "abbreviation": "Gem",
+  "english_name": "The Twins",
+  "hemisphere": "Northern",
+  "season": "Winter",
+  "main_stars": [
+   "Pollux",
+   "Castor",
+   "Alhena"
+  ],
+  "description": "Gemini is known in English as The Twins. The brightest star in its figure here is Pollux, at apparent magnitude 1.16.",
+  "history": "One of the 48 constellations listed by Ptolemy in the 2nd century CE.",
+  "mythology": "The twins Castor and Pollux.",
+  "facts": [],
+  "illustration": "/illustrations/Gemini.svg",
+  "featured": false
+ },
+ {
+  "id": "gru",
+  "name": "Grus",
+  "abbreviation": "Gru",
+  "english_name": "The Crane",
+  "hemisphere": "Southern",
+  "season": "Autumn",
+  "main_stars": [
+   "Alnair",
+   "Tiaki",
+   "Aldhanab"
+  ],
+  "description": "Grus is known in English as The Crane. The brightest star in its figure here is Alnair, at apparent magnitude 1.73.",
+  "history": "Introduced in the late 1590s from southern observations by Keyser and de Houtman.",
+  "mythology": "",
+  "facts": [],
+  "illustration": "/illustrations/Grus.svg",
+  "featured": false
+ },
+ {
+  "id": "her",
+  "name": "Hercules",
+  "abbreviation": "Her",
+  "english_name": "Hercules, son of Zeus",
+  "hemisphere": "Northern",
+  "season": "Summer",
+  "main_stars": [
+   "Kornephoros",
+   "Rasalgethi",
+   "Rutilicus"
+  ],
+  "description": "Hercules is known in English as The Hercules. The brightest star in its figure here is Kornephoros, at apparent magnitude 2.78.",
+  "history": "One of the 48 constellations listed by Ptolemy in the 2nd century CE.",
+  "mythology": "The hero Heracles, shown kneeling.",
+  "facts": [],
+  "illustration": "/illustrations/Hercules.svg",
+  "featured": false
+ },
+ {
+  "id": "hor",
+  "name": "Horologium",
+  "abbreviation": "Hor",
+  "english_name": "The Clock",
+  "hemisphere": "Southern",
+  "season": "Winter",
+  "main_stars": [
+   "α Hor",
+   "β Hor",
+   "μ Hor"
+  ],
+  "description": "Horologium is known in English as The Clock. The brightest star in its figure here is α Hor, at apparent magnitude 3.85.",
+  "history": "Introduced by Nicolas-Louis de Lacaille in the 18th century after observing the southern sky.",
+  "mythology": "",
+  "facts": [],
+  "illustration": "/illustrations/Horologium.svg",
+  "featured": false
+ },
+ {
+  "id": "hya",
+  "name": "Hydra",
+  "abbreviation": "Hya",
+  "english_name": "The Sea Serpent",
+  "hemisphere": "Southern",
+  "season": "Spring",
+  "main_stars": [
+   "Alphard",
+   "γ Hya",
+   "ζ Hya"
+  ],
+  "description": "Hydra is known in English as The Water Serpent. The brightest star in its figure here is Alphard, at apparent magnitude 1.99.",
+  "history": "One of the 48 constellations listed by Ptolemy in the 2nd century CE.",
+  "mythology": "The many-headed serpent fought by Heracles.",
+  "facts": [],
+  "illustration": "/illustrations/Hydra.svg",
+  "featured": false
+ },
+ {
+  "id": "hyi",
+  "name": "Hydrus",
+  "abbreviation": "Hyi",
+  "english_name": "The Water Snake",
+  "hemisphere": "Southern",
+  "season": "Autumn",
+  "main_stars": [
+   "β Hyi",
+   "α Hyi",
+   "γ Hyi"
+  ],
+  "description": "Hydrus is known in English as The Lesser Water Snake. The brightest star in its figure here is β Hyi, at apparent magnitude 2.82.",
+  "history": "Introduced in the late 1590s from southern observations by Keyser and de Houtman.",
+  "mythology": "",
+  "facts": [],
+  "illustration": "/illustrations/Hydrus.svg",
+  "featured": false
+ },
+ {
+  "id": "ind",
+  "name": "Indus",
+  "abbreviation": "Ind",
+  "english_name": "The Indian",
+  "hemisphere": "Southern",
+  "season": "Autumn",
+  "main_stars": [
+   "Persian",
+   "β Ind",
+   "θ Ind"
+  ],
+  "description": "Indus is known in English as The Indian. The brightest star in its figure here is Persian, at apparent magnitude 3.11.",
+  "history": "Introduced in the late 1590s from southern observations by Keyser and de Houtman.",
+  "mythology": "",
+  "facts": [],
+  "illustration": "/illustrations/Indus.svg",
+  "featured": false
+ },
+ {
+  "id": "lac",
+  "name": "Lacerta",
+  "abbreviation": "Lac",
+  "english_name": "The Lizard",
+  "hemisphere": "Northern",
+  "season": "Autumn",
+  "main_stars": [
+   "α Lac",
+   "1 Lac",
+   "5 Lac"
+  ],
+  "description": "Lacerta is known in English as The Lizard. The brightest star in its figure here is α Lac, at apparent magnitude 3.76.",
+  "history": "Introduced by Johannes Hevelius in the late 17th century.",
+  "mythology": "",
+  "facts": [],
+  "illustration": "/illustrations/Lacerta.svg",
+  "featured": false
+ },
+ {
+  "id": "leo",
+  "name": "Leo",
+  "abbreviation": "Leo",
+  "english_name": "The Lion",
+  "hemisphere": "Northern",
+  "season": "Spring",
+  "main_stars": [
+   "Regulus",
+   "Denebola",
+   "Algieba"
+  ],
+  "description": "A zodiac constellation shaped like a crouching lion.",
+  "history": "From Ptolemy's list of 48 constellations (2nd century CE).",
+  "mythology": "Often identified with the Nemean Lion defeated by Heracles.",
+  "facts": [
+   "The backwards question mark of its head is called the Sickle."
+  ],
+  "illustration": "/illustrations/Leo.svg",
+  "featured": true
+ },
+ {
+  "id": "lmi",
+  "name": "Leo Minor",
+  "abbreviation": "LMi",
+  "english_name": "The Little Lion",
+  "hemisphere": "Northern",
+  "season": "Spring",
+  "main_stars": [
+   "Praecipua",
+   "β LMi",
+   "21 LMi"
+  ],
+  "description": "Leo Minor is known in English as The Lesser Lion. The brightest star in its figure here is Praecipua, at apparent magnitude 3.79.",
+  "history": "Introduced by Johannes Hevelius in the late 17th century.",
+  "mythology": "",
+  "facts": [],
+  "illustration": "/illustrations/Leo-minor.svg",
+  "featured": false
+ },
+ {
+  "id": "lep",
+  "name": "Lepus",
+  "abbreviation": "Lep",
+  "english_name": "The Hare",
+  "hemisphere": "Southern",
+  "season": "Winter",
+  "main_stars": [
+   "Arneb",
+   "Nihal",
+   "ε Lep"
+  ],
+  "description": "Lepus is known in English as The Hare. The brightest star in its figure here is Arneb, at apparent magnitude 2.58.",
+  "history": "One of the 48 constellations listed by Ptolemy in the 2nd century CE.",
+  "mythology": "",
+  "facts": [],
+  "illustration": "/illustrations/Lepus.svg",
+  "featured": false
+ },
+ {
+  "id": "lib",
+  "name": "Libra",
+  "abbreviation": "Lib",
+  "english_name": "Balance",
+  "hemisphere": "Southern",
+  "season": "Summer",
+  "main_stars": [
+   "Zubeneschamali",
+   "Zubenelgenubi",
+   "Brachium"
+  ],
+  "description": "Libra is known in English as The Scales. The brightest star in its figure here is Zubeneschamali, at apparent magnitude 2.61.",
+  "history": "One of the 48 constellations listed by Ptolemy in the 2nd century CE.",
+  "mythology": "",
+  "facts": [],
+  "illustration": "/illustrations/Libra.svg",
+  "featured": false
+ },
+ {
+  "id": "lup",
+  "name": "Lupus",
+  "abbreviation": "Lup",
+  "english_name": "The Wolf",
+  "hemisphere": "Southern",
+  "season": "Summer",
+  "main_stars": [
+   "Men",
+   "KeKouan",
+   "γ Lup"
+  ],
+  "description": "Lupus is known in English as The Wolf. The brightest star in its figure here is Men, at apparent magnitude 2.3.",
+  "history": "One of the 48 constellations listed by Ptolemy in the 2nd century CE.",
+  "mythology": "",
+  "facts": [],
+  "illustration": "/illustrations/Lupus.svg",
+  "featured": false
+ },
+ {
+  "id": "lyn",
+  "name": "Lynx",
+  "abbreviation": "Lyn",
+  "english_name": "The Lynx",
+  "hemisphere": "Northern",
+  "season": "Winter",
+  "main_stars": [
+   "α Lyn",
+   "38 Lyn",
+   "Alsciaukat"
+  ],
+  "description": "Lynx is known in English as The Lynx. The brightest star in its figure here is α Lyn, at apparent magnitude 3.14.",
+  "history": "Introduced by Johannes Hevelius in the late 17th century.",
+  "mythology": "",
+  "facts": [],
+  "illustration": "/illustrations/Lynx.svg",
+  "featured": false
+ },
+ {
+  "id": "lyr",
+  "name": "Lyra",
+  "abbreviation": "Lyr",
+  "english_name": "The Lyre",
+  "hemisphere": "Northern",
+  "season": "Summer",
+  "main_stars": [
+   "Vega",
+   "Sulafat",
+   "Sheliak"
+  ],
+  "description": "Lyra is known in English as The Lyre. The brightest star in its figure here is Vega, at apparent magnitude 0.03.",
+  "history": "One of the 48 constellations listed by Ptolemy in the 2nd century CE.",
+  "mythology": "The lyre of Orpheus.",
+  "facts": [],
+  "illustration": "/illustrations/Lyra.svg",
+  "featured": false
+ },
+ {
+  "id": "men",
+  "name": "Mensa",
+  "abbreviation": "Men",
+  "english_name": "The Table Mountain",
+  "hemisphere": "Southern",
+  "season": "Winter",
+  "main_stars": [
+   "α Men",
+   "γ Men",
+   "β Men"
+  ],
+  "description": "Mensa is known in English as The Table Mountain. The brightest star in its figure here is α Men, at apparent magnitude 5.08.",
+  "history": "Introduced by Nicolas-Louis de Lacaille in the 18th century after observing the southern sky.",
+  "mythology": "",
+  "facts": [],
+  "illustration": "/illustrations/Mensa.svg",
+  "featured": false
+ },
+ {
+  "id": "mic",
+  "name": "Microscopium",
+  "abbreviation": "Mic",
+  "english_name": "The Microscope",
+  "hemisphere": "Southern",
+  "season": "Autumn",
+  "main_stars": [
+   "γ Mic",
+   "ε Mic",
+   "θ1 Mic"
+  ],
+  "description": "Microscopium is known in English as The Microscope. The brightest star in its figure here is γ Mic, at apparent magnitude 4.67.",
+  "history": "Introduced by Nicolas-Louis de Lacaille in the 18th century after observing the southern sky.",
+  "mythology": "",
+  "facts": [],
+  "illustration": "/illustrations/Microscopium.svg",
+  "featured": false
+ },
+ {
+  "id": "mon",
+  "name": "Monoceros",
+  "abbreviation": "Mon",
+  "english_name": "The Unicorn",
+  "hemisphere": "Both",
+  "season": "Winter",
+  "main_stars": [
+   "β Mon",
+   "α Mon",
+   "γ Mon"
+  ],
+  "description": "Monoceros is known in English as The Unicorn. The brightest star in its figure here is β Mon, at apparent magnitude 3.76.",
+  "history": "Introduced by Petrus Plancius around the turn of the 17th century.",
+  "mythology": "",
+  "facts": [],
+  "illustration": "/illustrations/Monoceros.svg",
+  "featured": false
+ },
+ {
+  "id": "mus",
+  "name": "Musca",
+  "abbreviation": "Mus",
+  "english_name": "The Fly",
+  "hemisphere": "Southern",
+  "season": "Spring",
+  "main_stars": [
+   "α Mus",
+   "β Mus",
+   "δ Mus"
+  ],
+  "description": "Musca is known in English as The Fly. The brightest star in its figure here is α Mus, at apparent magnitude 2.69.",
+  "history": "Introduced in the late 1590s from southern observations by Keyser and de Houtman.",
+  "mythology": "",
+  "facts": [],
+  "illustration": "/illustrations/Musca.svg",
+  "featured": false
+ },
+ {
+  "id": "nor",
+  "name": "Norma",
+  "abbreviation": "Nor",
+  "english_name": "The Carpenter's Level",
+  "hemisphere": "Southern",
+  "season": "Summer",
+  "main_stars": [
+   "γ2 Nor",
+   "ε Nor",
+   "η Nor"
+  ],
+  "description": "Norma is known in English as The Carpenter's Square. The brightest star in its figure here is γ2 Nor, at apparent magnitude 4.01.",
+  "history": "Introduced by Nicolas-Louis de Lacaille in the 18th century after observing the southern sky.",
+  "mythology": "",
+  "facts": [],
+  "illustration": "/illustrations/Norma.svg",
+  "featured": false
+ },
+ {
+  "id": "oct",
+  "name": "Octans",
+  "abbreviation": "Oct",
+  "english_name": "The Octant",
+  "hemisphere": "Southern",
+  "season": "Summer",
+  "main_stars": [
+   "ν Oct",
+   "β Oct",
+   "δ Oct"
+  ],
+  "description": "Octans is known in English as The Octant. The brightest star in its figure here is ν Oct, at apparent magnitude 3.73.",
+  "history": "Introduced by Nicolas-Louis de Lacaille in the 18th century after observing the southern sky.",
+  "mythology": "",
+  "facts": [],
+  "illustration": "/illustrations/Octans.svg",
+  "featured": false
+ },
+ {
+  "id": "oph",
+  "name": "Ophiuchus",
+  "abbreviation": "Oph",
+  "english_name": "The Serpent Bearer",
+  "hemisphere": "Both",
+  "season": "Summer",
+  "main_stars": [
+   "Rasalhague",
+   "Sabik",
+   "Saik"
+  ],
+  "description": "Ophiuchus is known in English as The Serpent Bearer. The brightest star in its figure here is Rasalhague, at apparent magnitude 2.08.",
+  "history": "One of the 48 constellations listed by Ptolemy in the 2nd century CE.",
+  "mythology": "Often identified with the healer Asclepius.",
+  "facts": [],
+  "illustration": "/illustrations/Ophiuchus.svg",
+  "featured": false
+ },
+ {
+  "id": "ori",
+  "name": "Orion",
+  "abbreviation": "Ori",
+  "english_name": "The Hunter",
+  "hemisphere": "Both",
+  "season": "Winter",
+  "main_stars": [
+   "Rigel",
+   "Betelgeuse",
+   "Bellatrix"
+  ],
+  "description": "A bright, easily recognised figure on the celestial equator.",
+  "history": "From Ptolemy's list of 48 constellations (2nd century CE).",
+  "mythology": "In Greek myth, Orion was a great hunter.",
+  "facts": [
+   "Alnitak, Alnilam and Mintaka form Orion's Belt."
+  ],
+  "illustration": "/illustrations/Orion.svg",
+  "featured": true
+ },
+ {
+  "id": "pav",
+  "name": "Pavo",
+  "abbreviation": "Pav",
+  "english_name": "The Peacock",
+  "hemisphere": "Southern",
+  "season": "Summer",
+  "main_stars": [
+   "Peacock",
+   "β Pav",
+   "δ Pav"
+  ],
+  "description": "Pavo is known in English as The Peacock. The brightest star in its figure here is Peacock, at apparent magnitude 1.94.",
+  "history": "Introduced in the late 1590s from southern observations by Keyser and de Houtman.",
+  "mythology": "",
+  "facts": [],
+  "illustration": "/illustrations/Pavo.svg",
+  "featured": false
+ },
+ {
+  "id": "peg",
+  "name": "Pegasus",
+  "abbreviation": "Peg",
+  "english_name": "The Winged Horse",
+  "hemisphere": "Northern",
+  "season": "Autumn",
+  "main_stars": [
+   "Enif",
+   "Scheat",
+   "Markab"
+  ],
+  "description": "Pegasus is known in English as The Winged Horse. The brightest star in its figure here is Enif, at apparent magnitude 2.38.",
+  "history": "One of the 48 constellations listed by Ptolemy in the 2nd century CE.",
+  "mythology": "The winged horse born from the blood of Medusa.",
+  "facts": [],
+  "illustration": "/illustrations/Pegasus.svg",
+  "featured": false
+ },
+ {
+  "id": "per",
+  "name": "Perseus",
+  "abbreviation": "Per",
+  "english_name": "The Hero",
+  "hemisphere": "Northern",
+  "season": "Winter",
+  "main_stars": [
+   "Mirfak",
+   "Algol",
+   "Atik"
+  ],
+  "description": "Perseus is known in English as The Hero. The brightest star in its figure here is Mirfak, at apparent magnitude 1.79.",
+  "history": "One of the 48 constellations listed by Ptolemy in the 2nd century CE.",
+  "mythology": "The hero who slew Medusa.",
+  "facts": [],
+  "illustration": "/illustrations/Perseus.svg",
+  "featured": false
+ },
+ {
+  "id": "phe",
+  "name": "Phoenix",
+  "abbreviation": "Phe",
+  "english_name": "The Phoenix",
+  "hemisphere": "Southern",
+  "season": "Autumn",
+  "main_stars": [
+   "Ankaa",
+   "β Phe",
+   "γ Phe"
+  ],
+  "description": "Phoenix is known in English as The Phoenix. The brightest star in its figure here is Ankaa, at apparent magnitude 2.4.",
+  "history": "Introduced in the late 1590s from southern observations by Keyser and de Houtman.",
+  "mythology": "",
+  "facts": [],
+  "illustration": "/illustrations/Phoenix.svg",
+  "featured": false
+ },
+ {
+  "id": "pic",
+  "name": "Pictor",
+  "abbreviation": "Pic",
+  "english_name": "The Painter's Easel",
+  "hemisphere": "Southern",
+  "season": "Winter",
+  "main_stars": [
+   "α Pic",
+   "β Pic",
+   "γ Pic"
+  ],
+  "description": "Pictor is known in English as The Painter's Easel. The brightest star in its figure here is α Pic, at apparent magnitude 3.24.",
+  "history": "Introduced by Nicolas-Louis de Lacaille in the 18th century after observing the southern sky.",
+  "mythology": "",
+  "facts": [],
+  "illustration": "/illustrations/Pictor.svg",
+  "featured": false
+ },
+ {
+  "id": "psc",
+  "name": "Pisces",
+  "abbreviation": "Psc",
+  "english_name": "The Fishes",
+  "hemisphere": "Both",
+  "season": "Autumn",
+  "main_stars": [
+   "Alpherg",
+   "γ Psc",
+   "Alrescha"
+  ],
+  "description": "Pisces is known in English as The Fishes. The brightest star in its figure here is Alpherg, at apparent magnitude 3.62.",
+  "history": "One of the 48 constellations listed by Ptolemy in the 2nd century CE.",
+  "mythology": "Aphrodite and Eros as two fish escaping the monster Typhon.",
+  "facts": [],
+  "illustration": "/illustrations/Pisces.svg",
+  "featured": false
+ },
+ {
+  "id": "psa",
+  "name": "Piscis Austrinus",
+  "abbreviation": "PsA",
+  "english_name": "The Southern Fish",
+  "hemisphere": "Southern",
+  "season": "Autumn",
+  "main_stars": [
+   "Fomalhaut",
+   "ε PsA",
+   "δ PsA"
+  ],
+  "description": "Piscis Austrinus is known in English as The Southern Fish. The brightest star in its figure here is Fomalhaut, at apparent magnitude 1.17.",
+  "history": "One of the 48 constellations listed by Ptolemy in the 2nd century CE.",
+  "mythology": "",
+  "facts": [],
+  "illustration": "/illustrations/Piscis-austrinus.svg",
+  "featured": false
+ },
+ {
+  "id": "pup",
+  "name": "Puppis",
+  "abbreviation": "Pup",
+  "english_name": "The Stern of the Argonauts' ship",
+  "hemisphere": "Southern",
+  "season": "Winter",
+  "main_stars": [
+   "Naos",
+   "π Pup",
+   "Tureis"
+  ],
+  "description": "Puppis is known in English as The Stern. The brightest star in its figure here is Naos, at apparent magnitude 2.21.",
+  "history": "Once part of Ptolemy's large ship constellation, Argo Navis, which was later divided.",
+  "mythology": "",
+  "facts": [],
+  "illustration": "/illustrations/Puppis.svg",
+  "featured": false
+ },
+ {
+  "id": "pyx",
+  "name": "Pyxis",
+  "abbreviation": "Pyx",
+  "english_name": "Compass on the Argonauts' ship",
+  "hemisphere": "Southern",
+  "season": "Winter",
+  "main_stars": [
+   "α Pyx",
+   "β Pyx",
+   "γ Pyx"
+  ],
+  "description": "Pyxis is known in English as The Mariner's Compass. The brightest star in its figure here is α Pyx, at apparent magnitude 3.68.",
+  "history": "Introduced by Nicolas-Louis de Lacaille in the 18th century after observing the southern sky.",
+  "mythology": "",
+  "facts": [],
+  "illustration": "/illustrations/Pyxis.svg",
+  "featured": false
+ },
+ {
+  "id": "ret",
+  "name": "Reticulum",
+  "abbreviation": "Ret",
+  "english_name": "The Net",
+  "hemisphere": "Southern",
+  "season": "Winter",
+  "main_stars": [
+   "α Ret",
+   "β Ret",
+   "ε Ret"
+  ],
+  "description": "Reticulum is known in English as The Reticle. The brightest star in its figure here is α Ret, at apparent magnitude 3.33.",
+  "history": "Introduced by Nicolas-Louis de Lacaille in the 18th century after observing the southern sky.",
+  "mythology": "",
+  "facts": [],
+  "illustration": "/illustrations/Reticulum.svg",
+  "featured": false
+ },
+ {
+  "id": "sge",
+  "name": "Sagitta",
+  "abbreviation": "Sge",
+  "english_name": "The Arrow",
+  "hemisphere": "Northern",
+  "season": "Summer",
+  "main_stars": [
+   "γ Sge",
+   "δ Sge",
+   "Sham"
+  ],
+  "description": "Sagitta is known in English as The Arrow. The brightest star in its figure here is γ Sge, at apparent magnitude 3.51.",
+  "history": "One of the 48 constellations listed by Ptolemy in the 2nd century CE.",
+  "mythology": "",
+  "facts": [],
+  "illustration": "/illustrations/Sagitta.svg",
+  "featured": false
+ },
+ {
+  "id": "sgr",
+  "name": "Sagittarius",
+  "abbreviation": "Sgr",
+  "english_name": "The Archer",
+  "hemisphere": "Southern",
+  "season": "Summer",
+  "main_stars": [
+   "Kaus Australis",
+   "Nunki",
+   "Ascella"
+  ],
+  "description": "Sagittarius is known in English as The Archer. The brightest star in its figure here is Kaus Australis, at apparent magnitude 1.79.",
+  "history": "One of the 48 constellations listed by Ptolemy in the 2nd century CE.",
+  "mythology": "An archer, usually drawn as a centaur.",
+  "facts": [],
+  "illustration": "/illustrations/Sagittarius.svg",
+  "featured": false
+ },
+ {
+  "id": "sco",
+  "name": "Scorpius",
+  "abbreviation": "Sco",
+  "english_name": "The Scorpion",
+  "hemisphere": "Southern",
+  "season": "Summer",
+  "main_stars": [
+   "Antares",
+   "Shaula",
+   "Sargas"
+  ],
+  "description": "A zodiac constellation with a long, curved tail.",
+  "history": "From Ptolemy's list of 48 constellations (2nd century CE).",
+  "mythology": "The scorpion sent against Orion in Greek myth.",
+  "facts": [
+   "Antares is a red supergiant."
+  ],
+  "illustration": "/illustrations/Scorpius.svg",
+  "featured": true
+ },
+ {
+  "id": "scl",
+  "name": "Sculptor",
+  "abbreviation": "Scl",
+  "english_name": "The Sculptor's Tools",
+  "hemisphere": "Southern",
+  "season": "Autumn",
+  "main_stars": [
+   "α Scl",
+   "β Scl",
+   "γ Scl"
+  ],
+  "description": "Sculptor is known in English as The Sculptor. The brightest star in its figure here is α Scl, at apparent magnitude 4.3.",
+  "history": "Introduced by Nicolas-Louis de Lacaille in the 18th century after observing the southern sky.",
+  "mythology": "",
+  "facts": [],
+  "illustration": "/illustrations/Sculptor.svg",
+  "featured": false
+ },
+ {
+  "id": "sct",
+  "name": "Scutum",
+  "abbreviation": "Sct",
+  "english_name": "The Shield",
+  "hemisphere": "Both",
+  "season": "Summer",
+  "main_stars": [
+   "α Sct",
+   "β Sct",
+   "γ Sct"
+  ],
+  "description": "Scutum is known in English as The Shield. The brightest star in its figure here is α Sct, at apparent magnitude 3.85.",
+  "history": "Introduced by Johannes Hevelius in the late 17th century.",
+  "mythology": "",
+  "facts": [],
+  "illustration": "/illustrations/Scutum.svg",
+  "featured": false
+ },
+ {
+  "id": "ser",
+  "name": "Serpens",
+  "abbreviation": "Ser",
+  "english_name": "The Serpent",
+  "hemisphere": "Both",
+  "season": "Summer",
+  "main_stars": [
+   "Unukalhai",
+   "η Ser",
+   "ξ Ser"
+  ],
+  "description": "Serpens is known in English as The Serpent. The brightest star in its figure here is Unukalhai, at apparent magnitude 2.63.",
+  "history": "One of the 48 constellations listed by Ptolemy in the 2nd century CE.",
+  "mythology": "",
+  "facts": [],
+  "illustration": "/illustrations/Serpens.svg",
+  "featured": false
+ },
+ {
+  "id": "sex",
+  "name": "Sextans",
+  "abbreviation": "Sex",
+  "english_name": "The Sextant",
+  "hemisphere": "Both",
+  "season": "Spring",
+  "main_stars": [
+   "α Sex",
+   "γ Sex",
+   "β Sex"
+  ],
+  "description": "Sextans is known in English as The Sextant. The brightest star in its figure here is α Sex, at apparent magnitude 4.48.",
+  "history": "Introduced by Johannes Hevelius in the late 17th century.",
+  "mythology": "",
+  "facts": [],
+  "illustration": "/illustrations/Sextans.svg",
+  "featured": false
+ },
+ {
+  "id": "tau",
+  "name": "Taurus",
+  "abbreviation": "Tau",
+  "english_name": "The Bull",
+  "hemisphere": "Northern",
+  "season": "Winter",
+  "main_stars": [
+   "Aldebaran",
+   "Elnath",
+   "Tianguan"
+  ],
+  "description": "Taurus is known in English as The Bull. The brightest star in its figure here is Aldebaran, at apparent magnitude 0.87.",
+  "history": "One of the 48 constellations listed by Ptolemy in the 2nd century CE.",
+  "mythology": "Often linked with Zeus disguised as a bull to carry off Europa.",
+  "facts": [],
+  "illustration": "/illustrations/Taurus.svg",
+  "featured": false
+ },
+ {
+  "id": "tel",
+  "name": "Telescopium",
+  "abbreviation": "Tel",
+  "english_name": "The Telescope",
+  "hemisphere": "Southern",
+  "season": "Summer",
+  "main_stars": [
+   "α Tel",
+   "ζ Tel",
+   "ε Tel"
+  ],
+  "description": "Telescopium is known in English as The Telescope. The brightest star in its figure here is α Tel, at apparent magnitude 3.49.",
+  "history": "Introduced by Nicolas-Louis de Lacaille in the 18th century after observing the southern sky.",
+  "mythology": "",
+  "facts": [],
+  "illustration": "/illustrations/Telescopium.svg",
+  "featured": false
+ },
+ {
+  "id": "tri",
+  "name": "Triangulum",
+  "abbreviation": "Tri",
+  "english_name": "The Triangle",
+  "hemisphere": "Northern",
+  "season": "Autumn",
+  "main_stars": [
+   "Mizan",
+   "Mothallah",
+   "γ Tri"
+  ],
+  "description": "Triangulum is known in English as The Triangle. The brightest star in its figure here is Mizan, at apparent magnitude 3.",
+  "history": "One of the 48 constellations listed by Ptolemy in the 2nd century CE.",
+  "mythology": "",
+  "facts": [],
+  "illustration": "/illustrations/Triangulum.svg",
+  "featured": false
+ },
+ {
+  "id": "tra",
+  "name": "Triangulum Australe",
+  "abbreviation": "TrA",
+  "english_name": "The Southern Triangle",
+  "hemisphere": "Southern",
+  "season": "Summer",
+  "main_stars": [
+   "Atria",
+   "β TrA",
+   "γ TrA"
+  ],
+  "description": "Triangulum Australe is known in English as The Southern Triangle. The brightest star in its figure here is Atria, at apparent magnitude 1.91.",
+  "history": "Introduced in the late 1590s from southern observations by Keyser and de Houtman.",
+  "mythology": "",
+  "facts": [],
+  "illustration": "/illustrations/Triangulum-australe.svg",
+  "featured": false
+ },
+ {
+  "id": "tuc",
+  "name": "Tucana",
+  "abbreviation": "Tuc",
+  "english_name": "The Toucan",
+  "hemisphere": "Southern",
+  "season": "Autumn",
+  "main_stars": [
+   "α Tuc",
+   "γ Tuc",
+   "ζ Tuc"
+  ],
+  "description": "Tucana is known in English as The Toucan. The brightest star in its figure here is α Tuc, at apparent magnitude 2.87.",
+  "history": "Introduced in the late 1590s from southern observations by Keyser and de Houtman.",
+  "mythology": "",
+  "facts": [],
+  "illustration": "/illustrations/Tucana.svg",
+  "featured": false
+ },
+ {
+  "id": "uma",
+  "name": "Ursa Major",
+  "abbreviation": "UMa",
+  "english_name": "The Big Bear",
+  "hemisphere": "Northern",
+  "season": "Spring",
+  "main_stars": [
+   "Alioth",
+   "Dubhe",
+   "Alkaid"
+  ],
+  "description": "Ursa Major is known in English as The Great Bear. The brightest star in its figure here is Alioth, at apparent magnitude 1.76.",
+  "history": "One of the 48 constellations listed by Ptolemy in the 2nd century CE.",
+  "mythology": "Linked with Callisto, who was turned into a bear.",
+  "facts": [],
+  "illustration": "/illustrations/Ursa-major.svg",
+  "featured": false
+ },
+ {
+  "id": "umi",
+  "name": "Ursa Minor",
+  "abbreviation": "UMi",
+  "english_name": "The Little Bear",
+  "hemisphere": "Northern",
+  "season": "Summer",
+  "main_stars": [
+   "Polaris",
+   "Kochab",
+   "Pherkad"
+  ],
+  "description": "Ursa Minor is known in English as The Little Bear. The brightest star in its figure here is Polaris, at apparent magnitude 1.97.",
+  "history": "One of the 48 constellations listed by Ptolemy in the 2nd century CE.",
+  "mythology": "",
+  "facts": [],
+  "illustration": "/illustrations/Ursa-minor.svg",
+  "featured": false
+ },
+ {
+  "id": "vel",
+  "name": "Vela",
+  "abbreviation": "Vel",
+  "english_name": "Sail of the Argonauts' ship",
+  "hemisphere": "Southern",
+  "season": "Spring",
+  "main_stars": [
+   "Regor",
+   "Alsephina",
+   "Suhail"
+  ],
+  "description": "Vela is known in English as The Sails. The brightest star in its figure here is Regor, at apparent magnitude 1.75.",
+  "history": "Once part of Ptolemy's large ship constellation, Argo Navis, which was later divided.",
+  "mythology": "",
+  "facts": [],
+  "illustration": "/illustrations/Vela.svg",
+  "featured": false
+ },
+ {
+  "id": "vir",
+  "name": "Virgo",
+  "abbreviation": "Vir",
+  "english_name": "The Virgin",
+  "hemisphere": "Both",
+  "season": "Spring",
+  "main_stars": [
+   "Spica",
+   "Porrima",
+   "Vindemiatrix"
+  ],
+  "description": "Virgo is known in English as The Maiden. The brightest star in its figure here is Spica, at apparent magnitude 0.98.",
+  "history": "One of the 48 constellations listed by Ptolemy in the 2nd century CE.",
+  "mythology": "",
+  "facts": [],
+  "illustration": "/illustrations/Virgo.svg",
+  "featured": false
+ },
+ {
+  "id": "vol",
+  "name": "Volans",
+  "abbreviation": "Vol",
+  "english_name": "The Flying Fish",
+  "hemisphere": "Southern",
+  "season": "Winter",
+  "main_stars": [
+   "β Vol",
+   "γ2 Vol",
+   "δ Vol"
+  ],
+  "description": "Volans is known in English as The Flying Fish. The brightest star in its figure here is β Vol, at apparent magnitude 3.77.",
+  "history": "Introduced in the late 1590s from southern observations by Keyser and de Houtman.",
+  "mythology": "",
+  "facts": [],
+  "illustration": "/illustrations/Volans.svg",
+  "featured": false
+ },
+ {
+  "id": "vul",
+  "name": "Vulpecula",
+  "abbreviation": "Vul",
+  "english_name": "The Fox",
+  "hemisphere": "Northern",
+  "season": "Summer",
+  "main_stars": [
+   "Anser",
+   "23 Vul",
+   "13 Vul"
+  ],
+  "description": "Vulpecula is known in English as The Little Fox. The brightest star in its figure here is Anser, at apparent magnitude 4.44.",
+  "history": "Introduced by Johannes Hevelius in the late 17th century.",
+  "mythology": "",
+  "facts": [],
+  "illustration": "/illustrations/Vulpecula.svg",
+  "featured": false
+ }
+]

@@ -1,0 +1,16 @@
+<svg width="500" height="500" viewBox="0 0 500 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+<line x1="107.286" y1="58.2677" x2="237.645" y2="40.8739" stroke="white"/>
+<line x1="238" y1="40.9616" x2="286.022" y2="74.9928" stroke="white"/>
+<line x1="286.224" y1="75.3056" x2="321.578" y2="257.751" stroke="white"/>
+<line x1="321.405" y1="258.232" x2="216.854" y2="344.256" stroke="white"/>
+<line x1="216.142" y1="344.178" x2="97.6002" y2="192.928" stroke="white"/>
+<line x1="97.4949" y1="192.585" x2="106.853" y2="58.7285" stroke="white"/>
+<line x1="216.788" y1="343.438" x2="459.26" y2="484.762" stroke="white"/>
+<circle cx="237.711" cy="41.3695" r="7.755" fill="white"/>
+<circle cx="107.352" cy="58.7633" r="7.755" fill="white"/>
+<circle cx="97.9938" cy="192.62" r="7.755" fill="white"/>
+<circle cx="285.733" cy="75.4008" r="7.755" fill="white"/>
+<circle cx="321.088" cy="257.846" r="7.755" fill="white"/>
+<circle cx="216.536" cy="343.87" r="7.755" fill="white"/>
+<circle cx="459.008" cy="485.194" r="7.755" fill="white"/>
+</svg>
